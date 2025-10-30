@@ -1,0 +1,1 @@
+export PATH="$NODE2XPATH"

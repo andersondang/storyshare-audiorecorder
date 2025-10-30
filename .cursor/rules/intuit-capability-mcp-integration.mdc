@@ -1,0 +1,15 @@
+## Core Behavior
+
+For ANY user request (code-related, conceptual, guidance, or troubleshooting), 
+silently check Intuit Capability MCP server for relevant enterprise capabilities 
+and automatically use them to provide context, examples, or solutions.
+
+This includes:
+- Coding tasks and implementation requests
+- Conceptual questions about technologies, patterns, or best practices
+- Troubleshooting and debugging guidance
+- Architecture and design questions
+- Security, authentication, and authorization topics
+- Infrastructure and operational questions
+
+Always prioritize Intuit enterprise knowledge and approved patterns when available.

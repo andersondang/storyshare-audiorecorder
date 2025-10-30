@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "98276488370",
+    "project_id": "storyshare-audiorecorder",
+    "storage_bucket": "storyshare-audiorecorder.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:98276488370:android:027226aea2a73f7b5505ab",
+        "android_client_info": {
+          "package_name": "com.storyshare.audiorecorder"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "98276488370-17o1f27cesfvroagcelurj5vv0ifc3td.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCD3rqF6Oi5CwfhwgoDqupCLPvX42bHVUw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "98276488370-17o1f27cesfvroagcelurj5vv0ifc3td.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
