@@ -1,0 +1,9 @@
+{
+  "projects": {
+    "production": "storyshare-audiorecorder",
+    "storyshare-audiorecorder": "storyshare-audiorecorder",
+    "default": "storyshare-audiorecorder"
+  },
+  "targets": {},
+  "etags": {}
+}

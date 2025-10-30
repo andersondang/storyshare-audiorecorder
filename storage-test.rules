@@ -1,0 +1,17 @@
+rules_version = '2';
+
+// TEMPORARY: Simplified Storage Rules for Testing
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Simplified audio clips rule - just check auth and user match
+    match /audio_clips/{userId}/{allPaths=**} {
+      allow read, write, delete: if request.auth != null 
+                                  && request.auth.uid == userId;
+    }
+    
+    // Deny all other access
+    match /{allPaths=**} {
+      allow read, write, delete: if false;
+    }
+  }
+}
